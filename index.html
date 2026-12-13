@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moshal Tab</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="browser-shell">
+      <section class="chrome">
+        <div class="tab-strip">
+          <button class="circle-btn" aria-label="Tab menu">⌄</button>
+          <div class="active-tab"><span class="tab-logo">M</span><span>Moshal Tab</span><span class="tab-close">×</span></div>
+          <button class="new-tab" aria-label="New tab">＋</button>
+          <button class="ask-gemini" id="askGemini">✧ Ask Gemini</button>
+        </div>
+        <div class="address-row">
+          <div class="nav-controls"><span>‹</span><span>›</span><span>↻</span><span>⌂</span></div>
+          <div class="address-bar"><span>☷</span><span id="addressText">Search Moshal Tab or type a URL</span><span class="address-actions">⌕　☆</span></div>
+          <div class="chrome-actions"><span>◉</span><span>♧<b>1</b></span><span>◷</span><span>◯</span><span>⋮</span></div>
+        </div>
+        <nav class="bookmark-bar" aria-label="Bookmarks">
+          <a href="https://youtube.com">▶ YouTube</a><a href="https://translate.yandex.com">Yandex Translate</a><a href="https://reddit.com">reddit</a><a href="https://twitter.com">♥ x twitter</a><a href="https://chat.openai.com">◉ Chat GPT</a><a href="https://joacademy.com">✺ Jo Academy</a><a href="#">▱ Extensions</a>
+        </nav>
+      </section>
+
+      <section class="home" id="home">
+        <h1>Moshal Tab</h1>
+        <form class="search-box" id="searchForm">
+          <span class="search-icon">⌕</span><input id="searchInput" autocomplete="off" placeholder="Search Moshal Tab or type a URL" /><button type="button" id="voiceBtn" aria-label="Voice search">♩</button><button type="button" id="imageBtn" aria-label="Image generator">▣</button><span class="divider"></span><button type="submit" class="ai-btn">✧ AI Mode</button>
+        </form>
+        <div class="shortcuts" id="shortcuts"></div>
+        <button class="store-pill" id="storeBtn"><span>▦</span> متجر ونشر الإضافات <b>1</b></button>
+      </section>
+    </main>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
